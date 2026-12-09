@@ -1,29 +1,16 @@
 ## Hello World 👋 👾
 
-I'm **Andrew Mahoney-Fernandes**, **Co-Founder/CEO [@NiftyLeague](https://github.com/NiftyLeague)** game studio!  
-I lead Web3 product and engineering efforts across our platform and games.  🎮
+I'm **Andrew Mahoney-Fernandes**. Founder, software engineer, and open-source developer.
 
-### 🚀  What I'm up to
+### 🚀  Currently building
 
-At Nifty League, we develop multiplayer games and dev tools that help indie studios launch efficiently.
+**[Adea](https://github.com/AndrewM-F/adea)**: a free and open-source Agentic Development Environment. One app for all your machines and coding harnesses.
 
-- ⚙️  Designing scalable, real-time game networking systems
-- 🧱  Building open, player-governed game economies
-- 🎮  Helping independent studios launch faster on our battle-tested framework
+**[Cortana](https://github.com/AndrewM-F/cortana)**: a local-first, second brain and RAG starter kit. Quickest setup for your own private agent-native memory system.
 
-### 🎮  Where I’ve been
+I'm particularly interested in agent orchestration, extensible software architectures, and rethinking how developers interact with their tools.
 
-Previously, a **DevOps Engineer [@Activision](https://github.com/Activision)**, I supported live operations for one of the biggest titles in gaming — **Call of Duty**!  🪖
+### 🎮  Background
 
-While much of my work was behind the scenes, here are a few snapshots showing my contributions under the hood:
-
-<div align="center">
-  <img src="./img/activision_contributions.png" alt="Activision contributions" width="600" height="auto">
-</div>
-<div align="center">
-  <img src="./img/activision_repo_insights.png" alt="Activision repo insights" width="600" height="auto">
-</div>
-
----
-
-🛠️ Always shipping.
+- **Co-Founder & CEO, [Nifty League](https://github.com/NiftyLeague)**: multiplayer games, real-time networking, and developer infrastructure.
+- **Former DevOps Engineer, [Activision](https://github.com/Activision)**: supported the infrastructure and live operations behind **Call of Duty**! 🪖
