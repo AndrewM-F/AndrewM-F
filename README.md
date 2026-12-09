@@ -8,7 +8,7 @@ I'm **Andrew Mahoney-Fernandes**. Founder, software engineer, and open-source de
 
 **[Cortana](https://github.com/AndrewM-F/cortana)**: a local-first, second brain and RAG starter kit. Quickest setup for your own private agent-native memory system.
 
-I'm particularly interested in agent orchestration, extensible software architectures, and rethinking how developers interact with their tools.
+I'm particularly interested in agent orchestration, extensible software architectures, and developer tooling.
 
 ### 🎮  Background
 
